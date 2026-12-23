@@ -1,0 +1,397 @@
+﻿File Name,File Format,Metadata Field,Extracted Value,Data Category,Sensitivity Level,Data Type,Scope,Values Found,Confidence,Detected By,Location
+01_admissions_register.pdf,PDF,Remarks,***-**-4210,PII,Critical,Social Security Number,Table column,15,High,value pattern,Page 1
+01_admissions_register.pdf,PDF,Remarks,****-****-***9-385,PCI,Critical,Card number,Table column,12,High,value pattern,Page 1
+01_admissions_register.pdf,PDF,Remarks,***,PCI,Critical,CVV,Table column,12,Medium,value pattern,Page 1
+01_admissions_register.pdf,PDF,Dx,***-**-7422,PII,Critical,Social Security Number,Table column,1,High,value pattern (wrong column),Page 6
+01_admissions_register.pdf,PDF,Rx,[REDACTED],PHI,High,Medication,Table column,215,High,field name + value,Page 1
+01_admissions_register.pdf,PDF,Insurance Member No,***-******-01,PHI,High,Health insurance ID,Table column,214,High,field name + value,Page 1
+01_admissions_register.pdf,PDF,Pt ID,*****79,PHI,High,Patient ID / MRN,Table column,212,High,field name + value,Page 1
+01_admissions_register.pdf,PDF,D.O.B,"*** *, ****",PII,High,Date of birth,Table column,211,High,field name + value,Page 1
+01_admissions_register.pdf,PDF,Dx,[REDACTED],PHI,High,Diagnosis,Table column,211,High,field name + value,Page 1
+01_admissions_register.pdf,PDF,ICD-10,[REDACTED],PHI,High,ICD-10 code,Table column,211,High,field name + value,Page 1
+01_admissions_register.pdf,PDF,Remarks,*******04,Identity,High,Passport number,Table column,27,Medium,value pattern,Page 1
+01_admissions_register.pdf,PDF,Remarks,[REDACTED],PHI,High,Diagnosis,Table column,23,Medium,value pattern,Page 1
+01_admissions_register.pdf,PDF,Remarks,**-**,PCI,High,Card expiry,Table column,12,Medium,value pattern,Page 1
+01_admissions_register.pdf,PDF,Remarks,****-**-**,PII,High,Date of birth,Table column,12,Medium,value pattern,Page 1
+01_admissions_register.pdf,PDF,Remarks,****-****-**13,Identity,High,Driver's license,Table column,12,Medium,value pattern,Page 1
+01_admissions_register.pdf,PDF,Remarks,***-*****13,PHI,High,Patient ID / MRN,Table column,8,High,value pattern,Page 1
+01_admissions_register.pdf,PDF,Rx,********84,PHI,High,Patient ID / MRN,Table column,2,High,value pattern (wrong column),Page 4
+01_admissions_register.pdf,PDF,Tel.,***-***-**99,PII,Medium,Phone number,Table column,208,High,field name + value,Page 1
+01_admissions_register.pdf,PDF,PATIENT NAME,"O***, D***",PII,Medium,Person name,Table column,204,High,field name + value,Page 1
+01_admissions_register.pdf,PDF,Remarks,L*** J***,PII,Medium,Person name,Table column,36,Medium,value pattern,Page 1
+01_admissions_register.pdf,PDF,Remarks,'+* *** *** **39,PII,Medium,Phone number,Table column,13,High,value pattern,Page 1
+01_admissions_register.pdf,PDF,Remarks,e***@example.org,PII,Medium,Email address,Table column,11,High,value pattern,Page 1
+01_admissions_register.pdf,PDF,PATIENT NAME,n***@example.com,PII,Medium,Email address,Table column,4,High,value pattern (wrong column),Page 2
+01_admissions_register.pdf,PDF,Author,M*** K***,PII,Medium,Person name,Document metadata,1,High,field name + value,PDF info
+01_admissions_register.pdf,PDF,Data Owner,M*** M***,PII,Medium,Person name,Document metadata,1,High,field name + value,Page 1
+01_admissions_register.pdf,PDF,Owner Email,m***@example.com,PII,Medium,Email address,Document metadata,1,High,field name + value,Page 1
+01_admissions_register.pdf,PDF,Owner Phone,***-***-**34,PII,Medium,Phone number,Document metadata,1,High,field name + value,Page 1
+01_admissions_register.pdf,PDF,Ward,Radiology,None,None,Not sensitive,Table column,222,',',Page 1
+01_admissions_register.pdf,PDF,Admit Dt,2026-10-23,None,None,Not sensitive,Table column,209,',',Page 1
+01_admissions_register.pdf,PDF,File size,40 KB,None,None,Not sensitive,Document metadata,1,',',File system
+01_admissions_register.pdf,PDF,CreationDate,D:20000101000000+00'00',None,None,Not sensitive,Document metadata,1,',',PDF info
+01_admissions_register.pdf,PDF,Creator,[withheld: free text],None,None,Not sensitive,Document metadata,1,',',PDF info
+01_admissions_register.pdf,PDF,Keywords,[withheld: free text],None,None,Not sensitive,Document metadata,1,',',PDF info
+01_admissions_register.pdf,PDF,ModDate,D:20000101000000+00'00',None,None,Not sensitive,Document metadata,1,',',PDF info
+01_admissions_register.pdf,PDF,Producer,ReportLab PDF Library - (opensource),None,None,Not sensitive,Document metadata,1,',',PDF info
+01_admissions_register.pdf,PDF,Subject,[withheld: free text],None,None,Not sensitive,Document metadata,1,',',PDF info
+01_admissions_register.pdf,PDF,Title,Admissions register,None,None,Not sensitive,Document metadata,1,',',PDF info
+01_admissions_register.pdf,PDF,Trapped,False,None,None,Not sensitive,Document metadata,1,',',PDF info
+01_admissions_register.pdf,PDF,Source System,AdmitTrack v2 (legacy),None,None,Not sensitive,Document metadata,1,',',Page 1
+01_admissions_register.pdf,PDF,Export Date,2026-11-24,None,None,Not sensitive,Document metadata,1,',',Page 1
+01_admissions_register.pdf,PDF,Record Count,225,None,None,Not sensitive,Document metadata,1,',',Page 1
+01_admissions_register.pdf,PDF,Retention,7 yrs,None,None,Not sensitive,Document metadata,1,',',Page 1
+02_hr_onboarding.docx,DOCX,Social Security #,***-**-1602,PII,Critical,Social Security Number,Table column,139,High,field name + value,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,***-**-4443,PII,Critical,Social Security Number,Table column,23,High,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,************0462,PCI,Critical,Card number,Table column,13,High,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,***,PCI,Critical,CVV,Table column,13,Medium,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,Emp. Code,***-**-6296,PII,Critical,Social Security Number,Table column,1,High,value pattern (wrong column),Table 2
+02_hr_onboarding.docx,DOCX,Driving Licence,****-****-**23,Identity,High,Driver's license,Table column,144,High,field name + value,Table 2
+02_hr_onboarding.docx,DOCX,Passport,*******89,Identity,High,Passport number,Table column,143,High,field name + value,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,**.**.****,PII,High,Date of birth,Table column,14,Medium,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,****-****-**86,Identity,High,Driver's license,Table column,14,Medium,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,****-**,PCI,High,Card expiry,Table column,13,Medium,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,*******39,Identity,High,Passport number,Table column,13,Medium,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,[REDACTED],PHI,High,Diagnosis,Table column,8,Medium,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,********83,PHI,High,Patient ID / MRN,Table column,4,High,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,E-mail,a***@mail.example.net,PII,Medium,Email address,Table column,145,High,field name + value,Table 2
+02_hr_onboarding.docx,DOCX,Res. Address,"*** [address], TX",PII,Medium,Postal address,Table column,144,High,field name + value,Table 2
+02_hr_onboarding.docx,DOCX,Emp. Code,****94,Identity,Medium,Employee ID,Table column,142,High,field name + value,Table 2
+02_hr_onboarding.docx,DOCX,Name of Employee,A*** K***,PII,Medium,Person name,Table column,137,High,field name + value,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,N*** M***,PII,Medium,Person name,Table column,18,Medium,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,n***@example.org,PII,Medium,Email address,Table column,13,High,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,HR comments,(***) ***-**11,PII,Medium,Phone number,Table column,10,High,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,Name of Employee,a***@example.org,PII,Medium,Email address,Table column,5,High,value pattern (wrong column),Table 2
+02_hr_onboarding.docx,DOCX,author,K*** D***,PII,Medium,Person name,Document metadata,1,High,field name + value,Document properties
+02_hr_onboarding.docx,DOCX,last_modified_by,W*** H***,PII,Medium,Person name,Document metadata,1,High,field name + value,Document properties
+02_hr_onboarding.docx,DOCX,comments,k***@example.com,PII,Medium,Email address,Document metadata,1,High,value pattern,Document properties
+02_hr_onboarding.docx,DOCX,(loose text),***-***-**42,PII,Medium,Phone number,Document metadata,1,High,value pattern,Page header
+02_hr_onboarding.docx,DOCX,Data Owner,W*** M***,PII,Medium,Person name,Document metadata,1,High,field name + value,Table 1
+02_hr_onboarding.docx,DOCX,Owner Email,w***@example.org,PII,Medium,Email address,Document metadata,1,High,field name + value,Table 1
+02_hr_onboarding.docx,DOCX,Owner Phone,***-***-**86,PII,Medium,Phone number,Document metadata,1,High,field name + value,Table 1
+02_hr_onboarding.docx,DOCX,Emp. Code,T*** R***,PII,Medium,Person name,Table column,1,Low,value pattern (wrong column),Table 2
+02_hr_onboarding.docx,DOCX,Name of Employee,******69,Identity,Medium,Employee ID,Table column,1,High,value pattern (wrong column),Table 2
+02_hr_onboarding.docx,DOCX,E-mail,Z*** R*** H***,PII,Medium,Person name,Table column,1,Low,value pattern (wrong column),Table 2
+02_hr_onboarding.docx,DOCX,HR comments,***-***25,Identity,Medium,Employee ID,Table column,1,High,value pattern,Table 2
+02_hr_onboarding.docx,DOCX,Dept,Cardiology,None,None,Not sensitive,Table column,147,',',Table 2
+02_hr_onboarding.docx,DOCX,(loose text),[withheld: free text],None,None,Not sensitive,Table column,3,',',Body
+02_hr_onboarding.docx,DOCX,File size,50 KB,None,None,Not sensitive,Document metadata,1,',',File system
+02_hr_onboarding.docx,DOCX,title,Onboarding tracker,None,None,Not sensitive,Document metadata,1,',',Document properties
+02_hr_onboarding.docx,DOCX,keywords,[withheld: free text],None,None,Not sensitive,Document metadata,1,',',Document properties
+02_hr_onboarding.docx,DOCX,created,2013-12-23 23:15:00+00:00,None,None,Not sensitive,Document metadata,1,',',Document properties
+02_hr_onboarding.docx,DOCX,modified,2013-12-23 23:15:00+00:00,None,None,Not sensitive,Document metadata,1,',',Document properties
+02_hr_onboarding.docx,DOCX,Source System,PeopleDesk,None,None,Not sensitive,Document metadata,1,',',Table 1
+02_hr_onboarding.docx,DOCX,Export Date,2026-11-25,None,None,Not sensitive,Document metadata,1,',',Table 1
+02_hr_onboarding.docx,DOCX,Record Count,153,None,None,Not sensitive,Document metadata,1,',',Table 1
+02_hr_onboarding.docx,DOCX,Retention,7 yrs,None,None,Not sensitive,Document metadata,1,',',Table 1
+03_billing_ledger.xlsx,XLSX,Security Code,***,PCI,Critical,CVV,Table column,646,High,field name + value,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,CC Num,************3748,PCI,Critical,Card number,Table column,641,High,field name + value,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,misc2,*** ** 4830,PII,Critical,Social Security Number,Table column,107,High,value pattern,Sheet tmp_old (hidden)
+03_billing_ledger.xlsx,XLSX,misc,***********6290,PCI,Critical,Card number,Table column,106,High,value pattern,Sheet tmp_old (hidden)
+03_billing_ledger.xlsx,XLSX,Comments,************1236,PCI,Critical,Card number,Table column,69,High,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Comments,***,PCI,Critical,CVV,Table column,68,Medium,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Comments,*** ** 8920,PII,Critical,Social Security Number,Table column,56,High,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Txn Ref,************5015,PCI,Critical,Card number,Table column,16,High,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,cust e-mail,***********1664,PCI,Critical,Card number,Table column,1,High,value pattern (wrong column),Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Name on Card,"S***, E***",PCI,High,Cardholder name,Table column,657,High,field name + value,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Valid Thru,**/****,PCI,High,Card expiry,Table column,646,High,field name + value,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,policy no,***-******-01,PHI,High,Health insurance ID,Table column,329,High,field name + value,Sheet Ins claims
+03_billing_ledger.xlsx,XLSX,diag,[REDACTED],PHI,High,Diagnosis,Table column,328,High,field name + value,Sheet Ins claims
+03_billing_ledger.xlsx,XLSX,patient_ref,******87,PHI,High,Patient ID / MRN,Table column,323,High,field name + value,Sheet Ins claims
+03_billing_ledger.xlsx,XLSX,Comments,**-**,PCI,High,Card expiry,Table column,68,Medium,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Comments,*******25,Identity,High,Passport number,Table column,66,Medium,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Comments,"*** **, ****",PII,High,Date of birth,Table column,47,Medium,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Comments,****-****-**96,Identity,High,Driver's license,Table column,47,Medium,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Comments,[REDACTED],PHI,High,Diagnosis,Table column,46,Medium,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Comments,********96,PHI,High,Patient ID / MRN,Table column,17,High,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,claim amt,***-*****42,PHI,High,Patient ID / MRN,Table column,1,High,value pattern,Sheet Ins claims
+03_billing_ledger.xlsx,XLSX,diag,***-*****41,PHI,High,Patient ID / MRN,Table column,1,High,value pattern (wrong column),Sheet Ins claims
+03_billing_ledger.xlsx,XLSX,Billing Addr,"*** [address], IL",PII,Medium,Postal address,Table column,648,High,field name + value,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,cust e-mail,e***@mail.example.net,PII,Medium,Email address,Table column,643,High,field name + value,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,field_6,***-***-**74,PII,Medium,Phone number,Table column,328,High,value pattern,Sheet Ins claims
+03_billing_ledger.xlsx,XLSX,Subscriber Name,D*** A*** T***,PII,Medium,Person name,Table column,321,High,field name + value,Sheet Ins claims
+03_billing_ledger.xlsx,XLSX,x,O*** K*** R***,PII,Medium,Person name,Table column,104,Low,column profile,Sheet tmp_old (hidden)
+03_billing_ledger.xlsx,XLSX,Comments,K*** N***,PII,Medium,Person name,Table column,101,Medium,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Comments,(***) ***-**39,PII,Medium,Phone number,Table column,55,High,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Comments,e***@example.org,PII,Medium,Email address,Table column,45,High,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Subscriber Name,s***@mail.example.net,PII,Medium,Email address,Table column,4,High,value pattern (wrong column),Sheet Ins claims
+03_billing_ledger.xlsx,XLSX,x,p***@mail.example.net,PII,Medium,Email address,Table column,2,High,value pattern,Sheet tmp_old (hidden)
+03_billing_ledger.xlsx,XLSX,creator,O*** H***,PII,Medium,Person name,Document metadata,1,High,field name + value,Workbook properties
+03_billing_ledger.xlsx,XLSX,Data Owner,J*** O***,PII,Medium,Person name,Document metadata,1,High,field name + value,Sheet README_meta
+03_billing_ledger.xlsx,XLSX,Owner Email,j***@mail.example.net,PII,Medium,Email address,Document metadata,1,High,field name + value,Sheet README_meta
+03_billing_ledger.xlsx,XLSX,Owner Phone,***.***.**73,PII,Medium,Phone number,Document metadata,1,High,field name + value,Sheet README_meta
+03_billing_ledger.xlsx,XLSX,Valid Thru,C*** P***,PII,Medium,Person name,Table column,1,Low,value pattern (wrong column),Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Status,"*** [address], OR",PII,Medium,Postal address,Table column,1,High,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,Amt,"*** [address], NJ",PII,Medium,Postal address,Table column,1,High,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,(cell comment),P*** M***,PII,Medium,Person name,Document metadata,1,Medium,value pattern,Sheet Payments FY26
+03_billing_ledger.xlsx,XLSX,File size,103 KB,None,None,Not sensitive,Document metadata,1,',',File system
+03_billing_ledger.xlsx,XLSX,title,Billing ledger,None,None,Not sensitive,Document metadata,1,',',Workbook properties
+03_billing_ledger.xlsx,XLSX,created,2026-12-23 15:46:33,None,None,Not sensitive,Document metadata,1,',',Workbook properties
+03_billing_ledger.xlsx,XLSX,modified,2026-12-23 15:46:33,None,None,Not sensitive,Document metadata,1,',',Workbook properties
+03_billing_ledger.xlsx,XLSX,Source System,LedgerPro export,None,None,Not sensitive,Document metadata,1,',',Sheet README_meta
+03_billing_ledger.xlsx,XLSX,Export Date,2026-07-27,None,None,Not sensitive,Document metadata,1,',',Sheet README_meta
+03_billing_ledger.xlsx,XLSX,Record Count,1100,None,None,Not sensitive,Document metadata,1,',',Sheet README_meta
+03_billing_ledger.xlsx,XLSX,(loose text),[withheld: free text],None,None,Not sensitive,Table column,1,',',Sheet Payments FY26
+04_crm_export.csv,CSV,tax/ssn,***-**-2477,PII,Critical,Social Security Number,Table column,429,High,field name + value,Block 3
+04_crm_export.csv,CSV,agent_notes,************3854,PCI,Critical,Card number,Table column,126,High,value pattern,Block 2
+04_crm_export.csv,CSV,agent_notes,***,PCI,Critical,CVV,Table column,122,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,agent_notes,*** ** 1900,PII,Critical,Social Security Number,Table column,115,High,value pattern,Block 2
+04_crm_export.csv,CSV,order_no,************1362,PCI,Critical,Card number,Table column,18,High,value pattern,Block 2
+04_crm_export.csv,CSV,(overflow),************7346,PCI,Critical,Card number,Table column,2,High,value pattern,Block 2
+04_crm_export.csv,CSV,(overflow),***,PCI,Critical,CVV,Table column,2,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,customer,***-**-2679,PII,Critical,Social Security Number,Table column,1,High,value pattern (wrong column),Block 3
+04_crm_export.csv,CSV,birth_dt,**/**/****,PII,High,Date of birth,Table column,434,High,field name + value,Block 3
+04_crm_export.csv,CSV,agent_notes,*/****,PCI,High,Card expiry,Table column,122,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,agent_notes,*******54,Identity,High,Passport number,Table column,114,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,agent_notes,[REDACTED],PHI,High,Diagnosis,Table column,104,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,agent_notes,**.**.****,PII,High,Date of birth,Table column,102,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,agent_notes,****-****-**73,Identity,High,Driver's license,Table column,102,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,agent_notes,***-*****64,PHI,High,Patient ID / MRN,Table column,70,High,value pattern,Block 2
+04_crm_export.csv,CSV,(overflow),**-**,PCI,High,Card expiry,Table column,2,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,(overflow),**/**/****,PII,High,Date of birth,Table column,1,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,(overflow),****-****-**45,Identity,High,Driver's license,Table column,1,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,(overflow),[REDACTED],PHI,High,Diagnosis,Table column,1,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,(overflow),********63,PHI,High,Patient ID / MRN,Table column,1,High,value pattern,Block 2
+04_crm_export.csv,CSV,mobile#,***.***.**80,PII,Medium,Phone number,Table column,1022,High,field name + value,Block 2
+04_crm_export.csv,CSV,Full Name,I*** S***,PII,Medium,Person name,Table column,1020,High,field name + value,Block 2
+04_crm_export.csv,CSV,Address Line,"*** [address], OR",PII,Medium,Postal address,Table column,1003,High,field name + value,Block 2
+04_crm_export.csv,CSV,EMAIL_ADDR,i***@example.org,PII,Medium,Email address,Table column,1001,High,field name + value,Block 2
+04_crm_export.csv,CSV,contact,***.***.**75,PII,Medium,Phone number,Table column,433,High,field name + value,Block 3
+04_crm_export.csv,CSV,mail,o***@example.com,PII,Medium,Email address,Table column,432,High,field name + value,Block 3
+04_crm_export.csv,CSV,customer,O*** C***,PII,Medium,Person name,Table column,420,High,field name + value,Block 3
+04_crm_export.csv,CSV,agent_notes,L*** R***,PII,Medium,Person name,Table column,211,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,agent_notes,h***@example.org,PII,Medium,Email address,Table column,126,High,value pattern,Block 2
+04_crm_export.csv,CSV,agent_notes,***.***.**51,PII,Medium,Phone number,Table column,107,High,value pattern,Block 2
+04_crm_export.csv,CSV,Full Name,i***@example.org,PII,Medium,Email address,Table column,21,High,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,customer,m***@example.com,PII,Medium,Email address,Table column,12,High,value pattern (wrong column),Block 3
+04_crm_export.csv,CSV,Address Line,(***) ***-**71,PII,Medium,Phone number,Table column,3,High,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,Address Line,a***@example.com,PII,Medium,Email address,Table column,2,High,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,mobile#,"*** [address], KY",PII,Medium,Postal address,Table column,2,High,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,agent_notes,"*** [address], TX",PII,Medium,Postal address,Table column,2,High,value pattern,Block 2
+04_crm_export.csv,CSV,status,"*** [address], KY",PII,Medium,Postal address,Table column,2,High,value pattern,Block 2
+04_crm_export.csv,CSV,Data Owner,M*** R***,PII,Medium,Person name,Document metadata,1,High,field name + value,Preamble
+04_crm_export.csv,CSV,Owner Email,m***@mail.example.net,PII,Medium,Email address,Document metadata,1,High,field name + value,Preamble
+04_crm_export.csv,CSV,Owner Phone,********95,PII,Medium,Phone number,Document metadata,1,High,field name + value,Preamble
+04_crm_export.csv,CSV,last_ip,m***@example.com,PII,Medium,Email address,Table column,1,High,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,EMAIL_ADDR,"*** [address], TX",PII,Medium,Postal address,Table column,1,High,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,(overflow),R*** J***,PII,Medium,Person name,Table column,1,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,last_ip,***.***.**24,PII,Medium,Phone number,Table column,1,High,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,cust_id,"*** [address], OR",PII,Medium,Postal address,Table column,1,High,value pattern,Block 2
+04_crm_export.csv,CSV,order_no,n***@example.com,PII,Medium,Email address,Table column,1,High,value pattern,Block 2
+04_crm_export.csv,CSV,last_ip,D*** K***,PII,Medium,Person name,Table column,1,Low,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,saved_card,s***@mail.example.net,PII,Medium,Email address,Table column,1,High,value pattern,Block 2
+04_crm_export.csv,CSV,saved_card,'+*-***-***-**08,PII,Medium,Phone number,Table column,1,High,value pattern,Block 2
+04_crm_export.csv,CSV,saved_card,A*** O***,PII,Medium,Person name,Table column,1,Medium,value pattern,Block 2
+04_crm_export.csv,CSV,mobile#,o***@example.org,PII,Medium,Email address,Table column,1,High,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,last_ip,"*** [address], **",PII,Medium,Postal address,Table column,1,High,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,birth_dt,(***) ***-**57,PII,Medium,Phone number,Table column,1,High,value pattern (wrong column),Block 3
+04_crm_export.csv,CSV,birth_dt,W*** C*** A***,PII,Medium,Person name,Table column,1,Low,value pattern (wrong column),Block 3
+04_crm_export.csv,CSV,mail,N*** S***,PII,Medium,Person name,Table column,1,Low,value pattern (wrong column),Block 3
+04_crm_export.csv,CSV,last_ip,203.0.***.***,PII,Low,IP address,Table column,1011,High,field name + value,Block 2
+04_crm_export.csv,CSV,saved_card,203.0.***.***,PII,Low,IP address,Table column,8,High,value pattern,Block 2
+04_crm_export.csv,CSV,cust_id,203.0.***.***,PII,Low,IP address,Table column,2,High,value pattern,Block 2
+04_crm_export.csv,CSV,EMAIL_ADDR,203.0.***.***,PII,Low,IP address,Table column,1,High,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,agent_notes,203.0.***.***,PII,Low,IP address,Table column,1,High,value pattern,Block 2
+04_crm_export.csv,CSV,Full Name,203.0.***.***,PII,Low,IP address,Table column,1,High,value pattern (wrong column),Block 2
+04_crm_export.csv,CSV,status,203.0.***.***,PII,Low,IP address,Table column,1,High,value pattern,Block 2
+04_crm_export.csv,CSV,File size,284 KB,None,None,Not sensitive,Document metadata,1,',',File system
+04_crm_export.csv,CSV,Source System,CRM nightly job,None,None,Not sensitive,Document metadata,1,',',Preamble
+04_crm_export.csv,CSV,Export Date,2026-05-18,None,None,Not sensitive,Document metadata,1,',',Preamble
+04_crm_export.csv,CSV,Record Count,1547,None,None,Not sensitive,Document metadata,1,',',Preamble
+04_crm_export.csv,CSV,Retention,36 months,None,None,Not sensitive,Document metadata,1,',',Preamble
+05_ehr_bridge_dump.json,JSON,notes,****-****-****-2295,PCI,Critical,Card number,Table column,31,High,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,notes,***,PCI,Critical,CVV,Table column,30,Medium,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,notes,*** ** 3461,PII,Critical,Social Security Number,Table column,23,High,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,dx,[REDACTED],PHI,High,Diagnosis,Table column,319,High,field name + value,$.records.payload
+05_ehr_bridge_dump.json,JSON,dob,**.**.****,PII,High,Date of birth,Table column,315,High,field name + value,$.records
+05_ehr_bridge_dump.json,JSON,patientId,***-*****75,PHI,High,Patient ID / MRN,Table column,315,High,field name + value,$.records.patient
+05_ehr_bridge_dump.json,JSON,MRN,******39,PHI,High,Patient ID / MRN,Table column,313,High,field name + value,$.records.payload
+05_ehr_bridge_dump.json,JSON,primaryDiagnosis,[REDACTED],PHI,High,Diagnosis,Table column,313,High,field name + value,$.records.clinical
+05_ehr_bridge_dump.json,JSON,member_id,**********96,PHI,High,Health insurance ID,Table column,311,High,field name + value,$.records.payload
+05_ehr_bridge_dump.json,JSON,meds,[REDACTED],PHI,High,Medication,Table column,309,High,field name + value,$.records.payload
+05_ehr_bridge_dump.json,JSON,birthDate,"*** **, ****",PII,High,Date of birth,Table column,308,High,field name + value,$.records.patient
+05_ehr_bridge_dump.json,JSON,bloodPressureOrLab,[REDACTED],PHI,High,Clinical value,Table column,305,High,field name + value,$.records.clinical
+05_ehr_bridge_dump.json,JSON,icdCode,[REDACTED],PHI,High,ICD-10 code,Table column,304,High,field name + value,$.records.clinical
+05_ehr_bridge_dump.json,JSON,notes,**-**,PCI,High,Card expiry,Table column,30,Medium,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,notes,** *** ****,PII,High,Date of birth,Table column,28,Medium,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,notes,******11,Identity,High,Driver's license,Table column,28,Medium,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,notes,[REDACTED],PHI,High,Diagnosis,Table column,26,Medium,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,notes,*******01,Identity,High,Passport number,Table column,23,Medium,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,notes,***-*****72,PHI,High,Patient ID / MRN,Table column,12,High,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,birthDate,***-*****11,PHI,High,Patient ID / MRN,Table column,1,High,value pattern (wrong column),$.records.patient
+05_ehr_bridge_dump.json,JSON,pt_name,Y*** B***,PII,Medium,Person name,Table column,309,High,field name + value,$.records.payload
+05_ehr_bridge_dump.json,JSON,phoneNumber,***-***-**69,PII,Medium,Phone number,Table column,309,High,field name + value,$.records.patient
+05_ehr_bridge_dump.json,JSON,fullName,E*** B***,PII,Medium,Person name,Table column,308,High,field name + value,$.records.patient
+05_ehr_bridge_dump.json,JSON,e_mail,y***@example.com,PII,Medium,Email address,Table column,304,High,field name + value,$.records.payload
+05_ehr_bridge_dump.json,JSON,notes,H*** G***,PII,Medium,Person name,Table column,53,Medium,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,notes,'+* *** *** **33,PII,Medium,Phone number,Table column,27,High,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,notes,v***@example.com,PII,Medium,Email address,Table column,21,High,value pattern,$.records
+05_ehr_bridge_dump.json,JSON,pt_name,A***@MAIL.EXAMPLE.NET,PII,Medium,Email address,Table column,10,High,value pattern (wrong column),$.records
+05_ehr_bridge_dump.json,JSON,fullName,G***@MAIL.EXAMPLE.NET,PII,Medium,Email address,Table column,3,High,value pattern (wrong column),$.records.patient
+05_ehr_bridge_dump.json,JSON,Data Owner,A*** V***,PII,Medium,Person name,Document metadata,1,High,field name + value,$._metadata
+05_ehr_bridge_dump.json,JSON,Owner Email,a***@example.com,PII,Medium,Email address,Document metadata,1,High,field name + value,$._metadata
+05_ehr_bridge_dump.json,JSON,Owner Phone,'+* *** *** **37,PII,Medium,Phone number,Document metadata,1,High,field name + value,$._metadata
+05_ehr_bridge_dump.json,JSON,icdCode,***.***.**53,PII,Medium,Phone number,Table column,1,High,value pattern (wrong column),$.records.clinical
+05_ehr_bridge_dump.json,JSON,schema,2.1-beta,None,None,Not sensitive,Table column,663,',',$.records
+05_ehr_bridge_dump.json,JSON,dept,Human Resources,None,None,Not sensitive,Table column,317,',',$.records.payload
+05_ehr_bridge_dump.json,JSON,File size,214 KB,None,None,Not sensitive,Document metadata,1,',',File system
+05_ehr_bridge_dump.json,JSON,Source System,EHR bridge,None,None,Not sensitive,Document metadata,1,',',$._metadata
+05_ehr_bridge_dump.json,JSON,Export Date,2026-11-22,None,None,Not sensitive,Document metadata,1,',',$._metadata
+05_ehr_bridge_dump.json,JSON,Record Count,663,None,None,Not sensitive,Document metadata,1,',',$._metadata
+06_payment_gateway.xml,XML,PAN,************5903,PCI,Critical,Card number,Table column,621,High,field name + value,/export/txn
+06_payment_gateway.xml,XML,CVV2,***,PCI,Critical,CVV,Table column,621,High,field name + value,/export/txn
+06_payment_gateway.xml,XML,Memo,****-****-***6-421,PCI,Critical,Card number,Table column,57,High,value pattern,/export/txn
+06_payment_gateway.xml,XML,Memo,***,PCI,Critical,CVV,Table column,52,Medium,value pattern,/export/txn
+06_payment_gateway.xml,XML,Memo,***-**-2559,PII,Critical,Social Security Number,Table column,42,High,value pattern,/export/txn
+06_payment_gateway.xml,XML,OrderNo,************5670,PCI,Critical,Card number,Table column,13,High,value pattern,/export/txn
+06_payment_gateway.xml,XML,(comment),************6491,PCI,Critical,Card number,Document metadata,1,High,value pattern,XML comment
+06_payment_gateway.xml,XML,ClientIP,************4776,PCI,Critical,Card number,Table column,1,High,value pattern (wrong column),/export/txn
+06_payment_gateway.xml,XML,Expiry,****-**,PCI,High,Card expiry,Table column,618,High,field name + value,/export/txn
+06_payment_gateway.xml,XML,CardHolder,H*** I***,PCI,High,Cardholder name,Table column,615,High,field name + value,/export/txn
+06_payment_gateway.xml,XML,Memo,*******02,Identity,High,Passport number,Table column,60,Medium,value pattern,/export/txn
+06_payment_gateway.xml,XML,Memo,[REDACTED],PHI,High,Diagnosis,Table column,53,Medium,value pattern,/export/txn
+06_payment_gateway.xml,XML,Memo,**-**,PCI,High,Card expiry,Table column,52,Medium,value pattern,/export/txn
+06_payment_gateway.xml,XML,Memo,**.**.****,PII,High,Date of birth,Table column,48,Medium,value pattern,/export/txn
+06_payment_gateway.xml,XML,Memo,****-****-**95,Identity,High,Driver's license,Table column,48,Medium,value pattern,/export/txn
+06_payment_gateway.xml,XML,Memo,********25,PHI,High,Patient ID / MRN,Table column,24,High,value pattern,/export/txn
+06_payment_gateway.xml,XML,Payer_Email,h***@mail.example.net,PII,Medium,Email address,Table column,621,High,field name + value,/export/txn
+06_payment_gateway.xml,XML,Memo,K*** M***,PII,Medium,Person name,Table column,116,Medium,value pattern,/export/txn
+06_payment_gateway.xml,XML,Memo,'+* *** *** **41,PII,Medium,Phone number,Table column,63,High,value pattern,/export/txn
+06_payment_gateway.xml,XML,Memo,a***@mail.example.net,PII,Medium,Email address,Table column,44,High,value pattern,/export/txn
+06_payment_gateway.xml,XML,OrderNo,m***@mail.example.net,PII,Medium,Email address,Table column,3,High,value pattern,/export/txn
+06_payment_gateway.xml,XML,CVV2,D*** L*** I***,PII,Medium,Person name,Table column,2,Low,value pattern (wrong column),/export/txn
+06_payment_gateway.xml,XML,(comment),o***@example.org,PII,Medium,Email address,Document metadata,1,High,value pattern,XML comment
+06_payment_gateway.xml,XML,Data Owner,E*** W***,PII,Medium,Person name,Document metadata,1,High,field name + value,/export/metadata/entry
+06_payment_gateway.xml,XML,Owner Email,e***@mail.example.net,PII,Medium,Email address,Document metadata,1,High,field name + value,/export/metadata/entry
+06_payment_gateway.xml,XML,Owner Phone,(***) ***-**13,PII,Medium,Phone number,Document metadata,1,High,field name + value,/export/metadata/entry
+06_payment_gateway.xml,XML,Amount,r***@example.org,PII,Medium,Email address,Table column,1,High,value pattern,/export/txn
+06_payment_gateway.xml,XML,CardHolder,***.***.**47,PII,Medium,Phone number,Table column,1,High,value pattern (wrong column),/export/txn
+06_payment_gateway.xml,XML,ClientIP,"N***, M***",PII,Medium,Person name,Table column,1,Low,value pattern (wrong column),/export/txn
+06_payment_gateway.xml,XML,ClientIP,203.0.***.***,PII,Low,IP address,Table column,617,High,field name + value,/export/txn
+06_payment_gateway.xml,XML,Expiry,203.0.***.***,PII,Low,IP address,Table column,1,High,value pattern (wrong column),/export/txn
+06_payment_gateway.xml,XML,CardHolder,203.0.***.***,PII,Low,IP address,Table column,1,High,value pattern (wrong column),/export/txn
+06_payment_gateway.xml,XML,PAN,203.0.***.***,PII,Low,IP address,Table column,1,High,value pattern (wrong column),/export/txn
+06_payment_gateway.xml,XML,File size,205 KB,None,None,Not sensitive,Document metadata,1,',',File system
+06_payment_gateway.xml,XML,env,PROD-copy,None,None,Not sensitive,Document metadata,1,',',/export
+06_payment_gateway.xml,XML,Source System,PayGate,None,None,Not sensitive,Document metadata,1,',',/export/metadata/entry
+06_payment_gateway.xml,XML,Export Date,2026-07-01,None,None,Not sensitive,Document metadata,1,',',/export/metadata/entry
+06_payment_gateway.xml,XML,Record Count,663,None,None,Not sensitive,Document metadata,1,',',/export/metadata/entry
+06_payment_gateway.xml,XML,Retention,36 months,None,None,Not sensitive,Document metadata,1,',',/export/metadata/entry
+07_support_queue.html,HTML,Message,****-****-****-3308,PCI,Critical,Card number,Table column,28,High,value pattern,HTML table 2
+07_support_queue.html,HTML,Message,*** ** 5192,PII,Critical,Social Security Number,Table column,28,High,value pattern,HTML table 2
+07_support_queue.html,HTML,Message,***,PCI,Critical,CVV,Table column,26,Medium,value pattern,HTML table 2
+07_support_queue.html,HTML,(comment),***-**-4417,PII,Critical,Social Security Number,Document metadata,1,High,value pattern,HTML comment
+07_support_queue.html,HTML,Opened,**** **** **** 8561,PCI,Critical,Card number,Table column,1,High,value pattern,HTML table 2
+07_support_queue.html,HTML,Opened,***,PCI,Critical,CVV,Table column,1,Medium,value pattern,HTML table 2
+07_support_queue.html,HTML,Message,"*** **, ****",PII,High,Date of birth,Table column,34,Medium,value pattern,HTML table 2
+07_support_queue.html,HTML,Message,******54,Identity,High,Driver's license,Table column,34,Medium,value pattern,HTML table 2
+07_support_queue.html,HTML,Message,*******57,Identity,High,Passport number,Table column,33,Medium,value pattern,HTML table 2
+07_support_queue.html,HTML,Message,**-**,PCI,High,Card expiry,Table column,26,Medium,value pattern,HTML table 2
+07_support_queue.html,HTML,Message,[REDACTED],PHI,High,Diagnosis,Table column,24,Medium,value pattern,HTML table 2
+07_support_queue.html,HTML,Message,********73,PHI,High,Patient ID / MRN,Table column,4,High,value pattern,HTML table 2
+07_support_queue.html,HTML,Opened,**-**,PCI,High,Card expiry,Table column,1,Medium,value pattern,HTML table 2
+07_support_queue.html,HTML,State,***-*****28,PHI,High,Patient ID / MRN,Table column,1,High,value pattern,HTML table 2
+07_support_queue.html,HTML,Call back,'+*-***-***-**09,PII,Medium,Phone number,Table column,341,High,field name + value,HTML table 2
+07_support_queue.html,HTML,Reply-To,c***@example.org,PII,Medium,Email address,Table column,334,High,field name + value,HTML table 2
+07_support_queue.html,HTML,Raised By,C*** C*** S***,PII,Medium,Person name,Table column,333,High,field name + value,HTML table 2
+07_support_queue.html,HTML,Message,L*** O***,PII,Medium,Person name,Table column,48,Medium,value pattern,HTML table 2
+07_support_queue.html,HTML,Message,N***@EXAMPLE.ORG,PII,Medium,Email address,Table column,26,High,value pattern,HTML table 2
+07_support_queue.html,HTML,Message,(***) ***-**09,PII,Medium,Phone number,Table column,24,High,value pattern,HTML table 2
+07_support_queue.html,HTML,Raised By,A***@MAIL.EXAMPLE.NET,PII,Medium,Email address,Table column,10,High,value pattern (wrong column),HTML table 2
+07_support_queue.html,HTML,author,G*** B***,PII,Medium,Person name,Document metadata,1,High,field name + value,HTML head
+07_support_queue.html,HTML,session_user_email,g***@example.com,PII,Medium,Email address,Document metadata,1,High,field name + value,HTML hidden input
+07_support_queue.html,HTML,Data Owner,G*** R***,PII,Medium,Person name,Document metadata,1,High,field name + value,HTML table 1
+07_support_queue.html,HTML,Owner Email,g***@mail.example.net,PII,Medium,Email address,Document metadata,1,High,field name + value,HTML table 1
+07_support_queue.html,HTML,Owner Phone,'+* *** *** **12,PII,Medium,Phone number,Document metadata,1,High,field name + value,HTML table 1
+07_support_queue.html,HTML,State,***-***-**47,PII,Medium,Phone number,Table column,1,High,value pattern,HTML table 2
+07_support_queue.html,HTML,Ticket,o***@example.org,PII,Medium,Email address,Table column,1,High,value pattern,HTML table 2
+07_support_queue.html,HTML,Login,******-*58,Identity,Low,Username,Table column,342,High,field name + value,HTML table 2
+07_support_queue.html,HTML,File size,67 KB,None,None,Not sensitive,Document metadata,1,',',File system
+07_support_queue.html,HTML,title,Support queue,None,None,Not sensitive,Document metadata,1,',',HTML head
+07_support_queue.html,HTML,generator,HelpHub 3,None,None,Not sensitive,Document metadata,1,',',HTML head
+07_support_queue.html,HTML,Source System,HelpHub,None,None,Not sensitive,Document metadata,1,',',HTML table 1
+07_support_queue.html,HTML,Export Date,2026-04-05,None,None,Not sensitive,Document metadata,1,',',HTML table 1
+07_support_queue.html,HTML,Record Count,359,None,None,Not sensitive,Document metadata,1,',',HTML table 1
+07_support_queue.html,HTML,Retention,7 yrs,None,None,Not sensitive,Document metadata,1,',',HTML table 1
+08_travel_desk.pptx,PPTX,Corp Card,**** **** **** 6638,PCI,Critical,Card number,Table column,67,High,field name + value,Slide 2
+08_travel_desk.pptx,PPTX,Trip Dt,****-****-***6-389,PCI,Critical,Card number,Table column,1,High,value pattern,Slide 6
+08_travel_desk.pptx,PPTX,Passport No,*******88,Identity,High,Passport number,Table column,69,High,field name + value,Slide 2
+08_travel_desk.pptx,PPTX,Birth Date,**.**.****,PII,High,Date of birth,Table column,67,High,field name + value,Slide 2
+08_travel_desk.pptx,PPTX,Traveller,M*** M*** B***,PII,Medium,Person name,Table column,70,High,field name + value,Slide 2
+08_travel_desk.pptx,PPTX,Staff ID,***-***93,Identity,Medium,Employee ID,Table column,69,High,field name + value,Slide 2
+08_travel_desk.pptx,PPTX,Mobile,***-***-**24,PII,Medium,Phone number,Table column,69,High,field name + value,Slide 2
+08_travel_desk.pptx,PPTX,(speaker notes),(***) ***-**04,PII,Medium,Phone number,Document metadata,4,High,value pattern,Slide 2
+08_travel_desk.pptx,PPTX,Traveller,i***@mail.example.net,PII,Medium,Email address,Table column,3,High,value pattern (wrong column),Slide 2
+08_travel_desk.pptx,PPTX,author,L*** F***,PII,Medium,Person name,Document metadata,1,High,field name + value,Presentation properties
+08_travel_desk.pptx,PPTX,last_modified_by,S*** C***,PII,Medium,Person name,Document metadata,1,High,field name + value,Presentation properties
+08_travel_desk.pptx,PPTX,Data Owner,H*** S***,PII,Medium,Person name,Document metadata,1,High,field name + value,Slide 1
+08_travel_desk.pptx,PPTX,Owner Email,H***@MAIL.EXAMPLE.NET,PII,Medium,Email address,Document metadata,1,High,field name + value,Slide 1
+08_travel_desk.pptx,PPTX,Owner Phone,********00,PII,Medium,Phone number,Document metadata,1,High,field name + value,Slide 1
+08_travel_desk.pptx,PPTX,(loose text),[withheld: free text],None,None,Not sensitive,Table column,8,',',Slide 1
+08_travel_desk.pptx,PPTX,File size,49 KB,None,None,Not sensitive,Document metadata,1,',',File system
+08_travel_desk.pptx,PPTX,title,Travel desk,None,None,Not sensitive,Document metadata,1,',',Presentation properties
+08_travel_desk.pptx,PPTX,comments,[withheld: free text],None,None,Not sensitive,Document metadata,1,',',Presentation properties
+08_travel_desk.pptx,PPTX,created,2013-01-27 09:14:16,None,None,Not sensitive,Document metadata,1,',',Presentation properties
+08_travel_desk.pptx,PPTX,modified,2013-01-27 09:15:58,None,None,Not sensitive,Document metadata,1,',',Presentation properties
+08_travel_desk.pptx,PPTX,Source System,TripDesk,None,None,Not sensitive,Document metadata,1,',',Slide 1
+08_travel_desk.pptx,PPTX,Export Date,2026-06-13,None,None,Not sensitive,Document metadata,1,',',Slide 1
+08_travel_desk.pptx,PPTX,Record Count,73,None,None,Not sensitive,Document metadata,1,',',Slide 1
+08_travel_desk.pptx,PPTX,Retention,7 yrs,None,None,Not sensitive,Document metadata,1,',',Slide 1
+09_claims_mail.eml,EML,Remarks,***-**-8261,PII,Critical,Social Security Number,Table column,18,High,value pattern,Mail body table 2
+09_claims_mail.eml,EML,Remarks,****-****-****-7361,PCI,Critical,Card number,Table column,13,High,value pattern,Mail body table 2
+09_claims_mail.eml,EML,Remarks,***,PCI,Critical,CVV,Table column,10,Medium,value pattern,Mail body table 2
+09_claims_mail.eml,EML,Rx given,[REDACTED],PHI,High,Medication,Table column,195,High,field name + value,Mail body table 2
+09_claims_mail.eml,EML,Condition,[REDACTED],PHI,High,Diagnosis,Table column,189,High,field name + value,Mail body table 2
+09_claims_mail.eml,EML,Member ID,**********04,PHI,High,Health insurance ID,Table column,184,High,field name + value,Mail body table 2
+09_claims_mail.eml,EML,DOB,** *** ****,PII,High,Date of birth,Table column,181,High,field name + value,Mail body table 2
+09_claims_mail.eml,EML,Remarks,**.**.****,PII,High,Date of birth,Table column,26,Medium,value pattern,Mail body table 2
+09_claims_mail.eml,EML,Remarks,****-****-**79,Identity,High,Driver's license,Table column,26,Medium,value pattern,Mail body table 2
+09_claims_mail.eml,EML,Remarks,[REDACTED],PHI,High,Diagnosis,Table column,18,Medium,value pattern,Mail body table 2
+09_claims_mail.eml,EML,Remarks,*******82,Identity,High,Passport number,Table column,16,Medium,value pattern,Mail body table 2
+09_claims_mail.eml,EML,Remarks,****-**,PCI,High,Card expiry,Table column,10,Medium,value pattern,Mail body table 2
+09_claims_mail.eml,EML,Remarks,***-*****03,PHI,High,Patient ID / MRN,Table column,8,High,value pattern,Attachment claims_rest.csv Block 1
+09_claims_mail.eml,EML,Subject,***-*****17,PHI,High,Patient ID / MRN,Document metadata,1,High,value pattern,Mail header
+09_claims_mail.eml,EML,Patient,A*** V***,PII,Medium,Person name,Table column,189,High,field name + value,Mail body table 2
+09_claims_mail.eml,EML,Tel,***.***.**62,PII,Medium,Phone number,Table column,189,High,field name + value,Mail body table 2
+09_claims_mail.eml,EML,Remarks,M*** C***,PII,Medium,Person name,Table column,31,Medium,value pattern,Mail body table 2
+09_claims_mail.eml,EML,Remarks,e***@example.com,PII,Medium,Email address,Table column,20,High,value pattern,Mail body table 2
+09_claims_mail.eml,EML,Remarks,(***) ***-**27,PII,Medium,Phone number,Table column,15,High,value pattern,Mail body table 2
+09_claims_mail.eml,EML,Patient,w***@example.com,PII,Medium,Email address,Table column,4,High,value pattern (wrong column),Attachment claims_rest.csv Block 1
+09_claims_mail.eml,EML,From,c***@example.com,PII,Medium,Email address,Document metadata,1,High,field name + value,Mail header
+09_claims_mail.eml,EML,From,C*** J***,PII,Medium,Person name,Document metadata,1,Medium,value pattern,Mail header
+09_claims_mail.eml,EML,To,m***@example.com,PII,Medium,Email address,Document metadata,1,High,field name + value,Mail header
+09_claims_mail.eml,EML,To,M*** B***,PII,Medium,Person name,Document metadata,1,Medium,value pattern,Mail header
+09_claims_mail.eml,EML,Message-ID,b***@mail.example.net,PII,Medium,Email address,Document metadata,1,High,value pattern,Mail header
+09_claims_mail.eml,EML,(loose text),***-***-**88,PII,Medium,Phone number,Document metadata,1,High,value pattern,Mail body
+09_claims_mail.eml,EML,Data Owner,Z*** W***,PII,Medium,Person name,Document metadata,1,High,field name + value,Mail body table 1
+09_claims_mail.eml,EML,Owner Email,z***@example.org,PII,Medium,Email address,Document metadata,1,High,field name + value,Mail body table 1
+09_claims_mail.eml,EML,Owner Phone,'+* *** *** **40,PII,Medium,Phone number,Document metadata,1,High,field name + value,Mail body table 1
+09_claims_mail.eml,EML,DOB,B*** S*** C***,PII,Medium,Person name,Table column,1,Low,value pattern (wrong column),Mail body table 2
+09_claims_mail.eml,EML,X-Originating-IP,203.0.***.***,PII,Low,IP address,Document metadata,1,High,field name + value,Mail header
+09_claims_mail.eml,EML,Claim#,A05-875,None,None,Not sensitive,Table column,187,',',Mail body table 2
+09_claims_mail.eml,EML,File size,43 KB,None,None,Not sensitive,Document metadata,1,',',File system
+09_claims_mail.eml,EML,Date,"Mon, 14 Sep 2026 09:12:44 -0400",None,None,Not sensitive,Document metadata,1,',',Mail header
+09_claims_mail.eml,EML,Source System,ClaimsBox,None,None,Not sensitive,Document metadata,1,',',Mail body table 1
+09_claims_mail.eml,EML,Export Date,2026-01-21,None,None,Not sensitive,Document metadata,1,',',Mail body table 1
+09_claims_mail.eml,EML,Record Count,202,None,None,Not sensitive,Document metadata,1,',',Mail body table 1
+09_claims_mail.eml,EML,Retention,7 yrs,None,None,Not sensitive,Document metadata,1,',',Mail body table 1
+10_badge_scan.jpg,JPG,NationalPassport,*******30,Identity,High,Passport number,Table column,39,High,field name + value,EXIF UserComment
+10_badge_scan.jpg,JPG,DL No,****-****-**22,Identity,High,Driver's license,Table column,38,High,field name + value,EXIF UserComment
+10_badge_scan.jpg,JPG,holder,L*** T***,PII,Medium,Person name,Table column,40,High,field name + value,EXIF UserComment
+10_badge_scan.jpg,JPG,badge_no,******20,Identity,Medium,Employee ID,Table column,37,High,field name + value,EXIF UserComment
+10_badge_scan.jpg,JPG,DL No,***-***27,Identity,Medium,Employee ID,Table column,2,High,value pattern (wrong column),EXIF UserComment
+10_badge_scan.jpg,JPG,GPSLocation,"**.****, -**.****",PII,Medium,GPS location,Document metadata,1,High,field name + value,EXIF GPS
+10_badge_scan.jpg,JPG,Data Owner,M*** M***,PII,Medium,Person name,Document metadata,1,High,field name + value,EXIF ImageDescription
+10_badge_scan.jpg,JPG,Owner Email,M***@EXAMPLE.COM,PII,Medium,Email address,Document metadata,1,High,field name + value,EXIF ImageDescription
+10_badge_scan.jpg,JPG,Owner Phone,***-***-**99,PII,Medium,Phone number,Document metadata,1,High,field name + value,EXIF ImageDescription
+10_badge_scan.jpg,JPG,Artist,S*** C***,PII,Medium,Person name,Document metadata,1,High,field name + value,EXIF
+10_badge_scan.jpg,JPG,dept,Radiology,None,None,Not sensitive,Table column,36,',',EXIF UserComment
+10_badge_scan.jpg,JPG,File size,53 KB,None,None,Not sensitive,Document metadata,1,',',File system
+10_badge_scan.jpg,JPG,Dimensions,900 x 560,None,None,Not sensitive,Document metadata,1,',',Image
+10_badge_scan.jpg,JPG,Source System,BadgeSuite,None,None,Not sensitive,Document metadata,1,',',EXIF ImageDescription
+10_badge_scan.jpg,JPG,Export Date,2026-08-09,None,None,Not sensitive,Document metadata,1,',',EXIF ImageDescription
+10_badge_scan.jpg,JPG,Record Count,41,None,None,Not sensitive,Document metadata,1,',',EXIF ImageDescription
+10_badge_scan.jpg,JPG,Retention,36 months,None,None,Not sensitive,Document metadata,1,',',EXIF ImageDescription
+10_badge_scan.jpg,JPG,Make,ScanCo,None,None,Not sensitive,Document metadata,1,',',EXIF
+10_badge_scan.jpg,JPG,Model,FlatBed 9,None,None,Not sensitive,Document metadata,1,',',EXIF
+10_badge_scan.jpg,JPG,Software,BadgeSuite 1.4,None,None,Not sensitive,Document metadata,1,',',EXIF

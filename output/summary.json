@@ -1,0 +1,451 @@
+{
+ "summary": [
+  {
+   "file": "01_admissions_register.pdf",
+   "format": "PDF",
+   "values": 2347,
+   "sensitive": 1890,
+   "categories": {
+    "PHI": 1096,
+    "PII": 719,
+    "PCI": 36,
+    "Identity": 39
+   },
+   "levels": {
+    "Low": 0,
+    "Medium": 480,
+    "High": 1370,
+    "Critical": 40
+   },
+   "highest": "Critical",
+   "multi": true,
+   "fields": 13
+  },
+  {
+   "file": "02_hr_onboarding.docx",
+   "format": "DOCX",
+   "values": 1308,
+   "sensitive": 1167,
+   "categories": {
+    "PHI": 12,
+    "PII": 658,
+    "PCI": 39,
+    "Identity": 458
+   },
+   "levels": {
+    "Low": 0,
+    "Medium": 625,
+    "High": 353,
+    "Critical": 189
+   },
+   "highest": "Critical",
+   "multi": true,
+   "fields": 15
+  },
+  {
+   "file": "03_billing_ledger.xlsx",
+   "format": "XLSX",
+   "values": 8724,
+   "sensitive": 6545,
+   "categories": {
+    "PHI": 1045,
+    "PII": 2469,
+    "PCI": 2918,
+    "Identity": 113
+   },
+   "levels": {
+    "Low": 0,
+    "Medium": 2259,
+    "High": 2576,
+    "Critical": 1710
+   },
+   "highest": "Critical",
+   "multi": true,
+   "fields": 24
+  },
+  {
+   "file": "04_crm_export.csv",
+   "format": "CSV",
+   "values": 12759,
+   "sensitive": 8731,
+   "categories": {
+    "PHI": 176,
+    "PII": 7944,
+    "PCI": 394,
+    "Identity": 217
+   },
+   "levels": {
+    "Low": 1025,
+    "Medium": 5837,
+    "High": 1054,
+    "Critical": 815
+   },
+   "highest": "Critical",
+   "multi": true,
+   "fields": 19
+  },
+  {
+   "file": "05_ehr_bridge_dump.json",
+   "format": "JSON",
+   "values": 5650,
+   "sensitive": 4692,
+   "categories": {
+    "PHI": 2528,
+    "PII": 2022,
+    "PCI": 91,
+    "Identity": 51
+   },
+   "levels": {
+    "Low": 0,
+    "Medium": 1348,
+    "High": 3260,
+    "Critical": 84
+   },
+   "highest": "Critical",
+   "multi": true,
+   "fields": 18
+  },
+  {
+   "file": "06_payment_gateway.xml",
+   "format": "XML",
+   "values": 5594,
+   "sensitive": 4402,
+   "categories": {
+    "PHI": 77,
+    "PII": 1566,
+    "PCI": 2651,
+    "Identity": 108
+   },
+   "levels": {
+    "Low": 620,
+    "Medium": 856,
+    "High": 1518,
+    "Critical": 1408
+   },
+   "highest": "Critical",
+   "multi": true,
+   "fields": 13
+  },
+  {
+   "file": "07_support_queue.html",
+   "format": "HTML",
+   "values": 2704,
+   "sensitive": 1707,
+   "categories": {
+    "PHI": 29,
+    "PII": 1186,
+    "PCI": 83,
+    "Identity": 409
+   },
+   "levels": {
+    "Low": 342,
+    "Medium": 1123,
+    "High": 157,
+    "Critical": 85
+   },
+   "highest": "Critical",
+   "multi": true,
+   "fields": 14
+  },
+  {
+   "file": "08_travel_desk.pptx",
+   "format": "PPTX",
+   "values": 507,
+   "sensitive": 424,
+   "categories": {
+    "PHI": 0,
+    "PII": 218,
+    "PCI": 68,
+    "Identity": 138
+   },
+   "levels": {
+    "Low": 0,
+    "Medium": 220,
+    "High": 136,
+    "Critical": 68
+   },
+   "highest": "Critical",
+   "multi": true,
+   "fields": 13
+  },
+  {
+   "file": "09_claims_mail.eml",
+   "format": "EML",
+   "values": 1520,
+   "sensitive": 1354,
+   "categories": {
+    "PHI": 595,
+    "PII": 684,
+    "PCI": 33,
+    "Identity": 42
+   },
+   "levels": {
+    "Low": 1,
+    "Medium": 458,
+    "High": 854,
+    "Critical": 41
+   },
+   "highest": "Critical",
+   "multi": true,
+   "fields": 16
+  },
+  {
+   "file": "10_badge_scan.jpg",
+   "format": "JPG",
+   "values": 208,
+   "sensitive": 161,
+   "categories": {
+    "PHI": 0,
+    "PII": 45,
+    "PCI": 0,
+    "Identity": 116
+   },
+   "levels": {
+    "Low": 0,
+    "Medium": 84,
+    "High": 77,
+    "Critical": 0
+   },
+   "highest": "High",
+   "multi": true,
+   "fields": 9
+  }
+ ],
+ "accuracy": {
+  "overall": {
+   "planted": 24240,
+   "found": 24128,
+   "correct": 24047,
+   "precision": 0.9966,
+   "recall": 0.992
+  },
+  "by_type": {
+   "address": {
+    "planted": 1746,
+    "found": 1747,
+    "correct": 1737,
+    "precision": 0.9943,
+    "recall": 0.9948
+   },
+   "card_expiry": {
+    "planted": 580,
+    "found": 579,
+    "correct": 579,
+    "precision": 1.0,
+    "recall": 0.9983
+   },
+   "card_number": {
+    "planted": 1729,
+    "found": 1791,
+    "correct": 1729,
+    "precision": 0.9654,
+    "recall": 1.0
+   },
+   "cardholder_name": {
+    "planted": 1142,
+    "found": 1138,
+    "correct": 1138,
+    "precision": 1.0,
+    "recall": 0.9965
+   },
+   "clinical_value": {
+    "planted": 150,
+    "found": 150,
+    "correct": 150,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "cvv": {
+    "planted": 1159,
+    "found": 1155,
+    "correct": 1155,
+    "precision": 1.0,
+    "recall": 0.9965
+   },
+   "diagnosis": {
+    "planted": 74,
+    "found": 74,
+    "correct": 74,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "dob": {
+    "planted": 1766,
+    "found": 1758,
+    "correct": 1758,
+    "precision": 1.0,
+    "recall": 0.9955
+   },
+   "driver_license": {
+    "planted": 485,
+    "found": 481,
+    "correct": 481,
+    "precision": 1.0,
+    "recall": 0.9918
+   },
+   "email": {
+    "planted": 3784,
+    "found": 3785,
+    "correct": 3784,
+    "precision": 0.9997,
+    "recall": 1.0
+   },
+   "employee_id": {
+    "planted": 248,
+    "found": 247,
+    "correct": 247,
+    "precision": 1.0,
+    "recall": 0.996
+   },
+   "gps_location": {
+    "planted": 1,
+    "found": 1,
+    "correct": 1,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "icd_code": {
+    "planted": 20,
+    "found": 20,
+    "correct": 20,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "insurance_id": {
+    "planted": 1011,
+    "found": 1010,
+    "correct": 1009,
+    "precision": 0.999,
+    "recall": 0.998
+   },
+   "ip_address": {
+    "planted": 482,
+    "found": 482,
+    "correct": 482,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "medication": {
+    "planted": 18,
+    "found": 19,
+    "correct": 18,
+    "precision": 0.9474,
+    "recall": 1.0
+   },
+   "passport_number": {
+    "planted": 585,
+    "found": 584,
+    "correct": 584,
+    "precision": 1.0,
+    "recall": 0.9983
+   },
+   "patient_id": {
+    "planted": 1287,
+    "found": 1285,
+    "correct": 1285,
+    "precision": 1.0,
+    "recall": 0.9984
+   },
+   "person_name": {
+    "planted": 3524,
+    "found": 3375,
+    "correct": 3370,
+    "precision": 0.9985,
+    "recall": 0.9563
+   },
+   "phone": {
+    "planted": 3146,
+    "found": 3145,
+    "correct": 3144,
+    "precision": 0.9997,
+    "recall": 0.9994
+   },
+   "ssn": {
+    "planted": 973,
+    "found": 972,
+    "correct": 972,
+    "precision": 1.0,
+    "recall": 0.999
+   },
+   "username": {
+    "planted": 330,
+    "found": 330,
+    "correct": 330,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "by_file": {
+   "01_admissions_register.pdf": {
+    "planted": 1202,
+    "found": 1195,
+    "correct": 1195,
+    "precision": 1.0,
+    "recall": 0.9942
+   },
+   "02_hr_onboarding.docx": {
+    "planted": 1133,
+    "found": 1129,
+    "correct": 1129,
+    "precision": 1.0,
+    "recall": 0.9965
+   },
+   "03_billing_ledger.xlsx": {
+    "planted": 5187,
+    "found": 5163,
+    "correct": 5145,
+    "precision": 0.9965,
+    "recall": 0.9919
+   },
+   "04_crm_export.csv": {
+    "planted": 7228,
+    "found": 7212,
+    "correct": 7179,
+    "precision": 0.9954,
+    "recall": 0.9932
+   },
+   "05_ehr_bridge_dump.json": {
+    "planted": 3140,
+    "found": 3131,
+    "correct": 3129,
+    "precision": 0.9994,
+    "recall": 0.9965
+   },
+   "06_payment_gateway.xml": {
+    "planted": 3240,
+    "found": 3210,
+    "correct": 3189,
+    "precision": 0.9935,
+    "recall": 0.9843
+   },
+   "07_support_queue.html": {
+    "planted": 1608,
+    "found": 1595,
+    "correct": 1593,
+    "precision": 0.9987,
+    "recall": 0.9907
+   },
+   "08_travel_desk.pptx": {
+    "planted": 418,
+    "found": 417,
+    "correct": 416,
+    "precision": 0.9976,
+    "recall": 0.9952
+   },
+   "09_claims_mail.eml": {
+    "planted": 926,
+    "found": 919,
+    "correct": 915,
+    "precision": 0.9956,
+    "recall": 0.9881
+   },
+   "10_badge_scan.jpg": {
+    "planted": 158,
+    "found": 157,
+    "correct": 157,
+    "precision": 1.0,
+    "recall": 0.9937
+   }
+  }
+ }
+}
